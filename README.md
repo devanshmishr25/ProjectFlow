@@ -2,6 +2,8 @@
 
 ProjectFlow is a modern, responsive, and robust full-stack project management application. With an intuitive GUI featuring progress trackers, visual workflow badges, and premium styling, ProjectFlow is built to make managing tasks and projects effortless.
 
+🚀 **Live Deployment**: [https://project-flow-gold.vercel.app/](https://project-flow-gold.vercel.app/)
+
 ### Features
 - **Secure Authentication**: Encrypted sign-ups and secure JWT-based logins.
 - **Premium UI Experience**: Beautifully styled glass-morphism dashboards, gradient progress visualizers, and polished responsive form validation.
